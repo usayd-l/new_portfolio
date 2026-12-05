@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Karaoke Roulette | Usayd Lakhani</title>
+<meta name="description" content="Karaoke Roulette, a phone app that lets nervous people join karaoke one line at a time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Inter+Tight:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script>try{if(sessionStorage.getItem('swipe')==='1')document.documentElement.classList.add('swipein')}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="g bar">
+  <a class="nm" href="index.html">Usayd Lakhani</a>
+  <nav aria-label="Main"><a href="archive.html" aria-current=page>Archive</a><a href="about.html">About</a><a href="contacts.html">Contacts</a></nav>
+</header>
+<main>
+<nav class="crumb" aria-label="Breadcrumb"><a href="archive.html">Archive</a><span aria-hidden="true">/</span><span aria-current="page">Karaoke Roulette</span></nav>
+<section class="g cs-head" id="top">
+  <div class="meta"><div class="row"><span>Year</span><span>2026</span></div><div class="row"><span>Context</span><span>DECO2102, University of Sydney</span></div><div class="row"><span>Role</span><span>Research, design, prototyping, testing</span></div><div class="row"><span>Tools</span><span>Figma</span></div><div class="row"><span>Prototype</span><span><a class="lk" href="https://www.figma.com/proto/NwWepgqMC7BIsLYqwFGpAB" target="_blank" rel="noopener">Open in Figma</a></span></div></div>
+  <div class="t"><h1>Karaoke<br>Roulette</h1><p>A phone app that lets nervous people join karaoke with a single line, at their own pace.</p></div>
+</section>
+<figure class="fig"><img src="images/kr-cover.jpg" width="1800" height="1012" alt="Karaoke Roulette, design development report cover" loading="lazy"><figcaption><span>00</span>Karaoke Roulette, design development report cover</figcaption></figure>
+<section class="g sec"><h2 class="k"><span>01</span>The problem</h2><div class="b"><p class="lead">Most people at karaoke want to join in. Fear stops them, not the room: the people around them are usually supportive.</p>
+<p>Our group research (A2) found that singing as a group feels much safer than singing alone, that people like joining from their own phone with a QR code, and that audiences reward passion, not pitch. The barrier drops when responsibility is shared.</p>
+<p>So I designed for Maya: she goes to karaoke with friends and sings along, but rarely sings solo.</p></div></section>
+<section class="g sec"><h2 class="k"><span>02</span>Design principles</h2><div class="b"><ul>
+<li><span>P1</span>Never surprise anyone into singing. Opt-in levels, a warning first, and a private Pass.</li>
+<li><span>P2</span>Safety in numbers first. The whole room sings by default; solos are short.</li>
+<li><span>P3</span>Make support visible. Reactions and singer counts stay on screen.</li>
+<li><span>P4</span>One clear state at a time. Each mode changes colour, layout, label and vibration.</li>
+<li><span>P5</span>Fair and transparent. Everyone can see who is up next.</li>
+</ul><p>It is a mobile app used in a dark venue and read in a glance. The phone keeps choices private, while the shared venue screen shows what the room sees.</p></div></section>
+<section class="g sec"><h2 class="k"><span>03</span>Exploring before committing</h2><div class="b"><p>I sketched alternatives for each key screen before building anything. For how someone gets picked, I compared pure random, an opt-in pool and a shared spotlight. I kept the opt-in pool so nobody is surprised, and the shared spotlight became the &ldquo;Make it a duet&rdquo; idea.</p>
+<p>Lo-fi v1 went through self-critique, two rounds of AI heuristic critique and a peer review before v2. When a friend tried the flow, he froze on the heads-up screen and didn&rsquo;t choose in time, so running out of time now counts as a pass.</p></div><figure class="fig"><img src="images/kr-ideation.jpg" width="1800" height="1012" alt="Ideation sketches and what was taken forward" loading="lazy"><figcaption><span>03</span>Ideation sketches and what was taken forward</figcaption></figure></section>
+<section class="g sec"><h2 class="k"><span>04</span>Visual language</h2><div class="b"><p>A dark &ldquo;Night / Stage&rdquo; base suits dim bars and doesn&rsquo;t light up a nervous user&rsquo;s face. Crowd Blue is used for actions, and Spotlight Pink appears only when it&rsquo;s your moment.</p>
+<p>I checked every colour pair against WCAG 2.2 AA. My first blue failed at 2.6:1 on dark, so it became the pressed state; white on the new blue is 5.4:1.</p></div><figure class="fig"><img src="images/kr-visual.jpg" width="1800" height="1012" alt="Colour, type and components" loading="lazy"><figcaption><span>04</span>Colour, type and components</figcaption></figure></section>
+<section class="g sec"><h2 class="k"><span>05</span>Testing the flow</h2><div class="b"><p>I ran moderated think-aloud sessions with three people across seven tasks: one on lo-fi v2 and two together on hi-fi v1. Think-aloud shows how being picked actually feels, which an expert review can&rsquo;t.</p>
+<p class="q">&ldquo;To sing along with the crowd. And give reactions.&rdquo;</p>
+<p>The hi-fi participants understood Crowd mode straight away; on lo-fi, the first participant had asked what it meant.</p></div><figure class="fig"><img src="images/kr-hifi-v1.jpg" width="1800" height="1012" alt="Hi-fi v1, the full flow" loading="lazy"><figcaption><span>05</span>Hi-fi v1, the full flow</figcaption></figure></section>
+<section class="g sec"><h2 class="k"><span>06</span>What testing changed</h2><div class="b"><ul>
+<li><span>01</span>The auto-pass grew to 15 seconds. &ldquo;I prefer 15 seconds&hellip; when I&rsquo;m drunk.&rdquo;</li>
+<li><span>02</span>Leave moved away from the level chip and now asks to confirm, after a participant&rsquo;s first instinct to change level was &ldquo;I press leave&rdquo;.</li>
+<li><span>03</span>Up next got bigger: &ldquo;[Name] is up next&rdquo;, with a larger avatar, because people read the lyrics and missed the card.</li>
+</ul><p>One trade-off: participants said they&rsquo;d rather cheer out loud, but I kept reactions so quieter people have a way in and the singer gets a count afterwards.</p></div><figure class="fig"><img src="images/kr-hifi-v2.jpg" width="1800" height="1012" alt="Hi-fi v1 against v2" loading="lazy"><figcaption><span>06</span>Hi-fi v1 against v2</figcaption></figure></section>
+<section class="g sec"><h2 class="k"><span>07</span>Reflection</h2><div class="b"><p class="lead">Nervous users need time and a safe way out more than encouragement.</p>
+<p>The heads-up grew from 5 to 10 to 15 seconds because people in a bar read slower than I designed for. The limits are real: only three participants, two of them tested together, and no regular solo singers. Next, I&rsquo;d design the duet and the shared venue screen, and retest the timer, Up next and reactions in a loud venue.</p></div></section>
+<div class="next"><div class="nl"><span>Next case study</span><a class="back" href="archive.html">&larr; Back to archive</a></div><a class="na" href="kahoot.html"><b>Kahoot! internship &rarr;</b></a></div>
+</main>
+<footer class="foot"><span>&copy; 2026 Usayd Lakhani. All rights reserved</span><span>Sydney, Australia</span><a href="#top" onclick="window.scrollTo({top:0});return false">Back to top</a></footer>
+</div>
+<script src="js/fx.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Archive | Usayd Lakhani</title>
+<meta name="description" content="Usayd Lakhani, integrative designer based in Sydney.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Inter+Tight:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script>try{if(sessionStorage.getItem('swipe')==='1')document.documentElement.classList.add('swipein')}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="g bar">
+  <a class="nm" href="index.html">Usayd Lakhani</a>
+  <nav aria-label="Main"><a href="archive.html" aria-current=page>Archive</a><a href="about.html">About</a><a href="contacts.html">Contacts</a></nav>
+</header>
+<div class="g ph-head" id="top"><h1>Archive</h1><p>Case studies, from university work to real clients. Newest first.</p></div>
+<main class="arc">
+  <div class="flt" role="group" aria-label="Filter case studies"><button type="button" data-f="all" aria-pressed=true>All<sup>5</sup></button><button type="button" data-f="interaction" aria-pressed=false>Interaction design<sup>1</sup></button><button type="button" data-f="product" aria-pressed=false>Product<sup>2</sup></button><button type="button" data-f="research" aria-pressed=false>Research<sup>2</sup></button><button type="button" data-f="brand" aria-pressed=false>Brand<sup>1</sup></button><button type="button" data-f="web" aria-pressed=false>Web and code<sup>2</sup></button></div>
+  <div class="hd"><span>No.</span><span></span><span>Project</span><span>Type</span><span>Where</span><span>Year</span><span></span></div>
+  <a class="e" data-tags="interaction research" href="karaoke-roulette.html" data-preview="images/kr-hifi-v1.jpg"><span class="soft">01</span><div class="ph"><img src=images/kr-hifi-v1.jpg alt="" loading=lazy></div><b>Karaoke Roulette</b><span>Interaction design, mobile app</span><span>University of Sydney</span><span>2026</span><span>&rarr;</span></a>
+  <a class="e" data-tags="product research" href="kahoot.html" data-preview="images/kh-redesign.jpg"><span class="soft">02</span><div class="ph"><img src=images/kh-redesign.jpg alt="" loading=lazy></div><b>Kahoot! internship</b><span>Product development, user testing</span><span>Remote</span><span>2024</span><span>&rarr;</span></a>
+  <a class="e" data-tags="web product" href="food-for-all.html" data-preview="images/presenting.jpg"><span class="soft">03</span><div class="ph"><img src=images/presenting.jpg alt="" loading=lazy></div><b>Food For All</b><span>Full-stack web app</span><span>Doha</span><span>2024</span><span>&rarr;</span></a>
+  <a class="e" data-tags="web" href="https://youtu.be/w0264rFeNOo" target="_blank" rel="noopener"><span class="soft">04</span><div class="ph"></div><b>AI face-tracking drone</b><span>Computer vision prototype</span><span>Sydney</span><span>2023</span><span>&nearr;</span></a>
+  <a class="e" data-tags="brand" href="xtcy-studios.html" data-preview="images/xtcy-banner.jpg"><span class="soft">05</span><div class="ph"><img src=images/xtcy-banner.jpg alt="" loading=lazy></div><b>XTCY Studios</b><span>Brand identity, art direction</span><span>Doha</span><span>2022-2024</span><span>&rarr;</span></a>
+  <p class="none" hidden>Nothing here yet.</p>
+</main>
+<script>
+{const bs=[...document.querySelectorAll('.flt button')],es=[...document.querySelectorAll('.arc .e')],em=document.querySelector('.arc .none');
+bs.forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;let n=0;
+bs.forEach(x=>x.setAttribute('aria-pressed',x===b));
+es.forEach(e=>{const on=f==='all'||e.dataset.tags.split(' ').includes(f);e.hidden=!on;if(on)n++});
+em.hidden=n>0;try{history.replaceState(null,'',f==='all'?location.pathname:'#'+f)}catch(_){}}));
+const h=location.hash.slice(1),m=bs.find(b=>b.dataset.f===h);if(m)m.click();}
+</script>
+<footer class="foot"><span>&copy; 2026 Usayd Lakhani. All rights reserved</span><span>Sydney, Australia</span><a href="#top" onclick="window.scrollTo({top:0});return false">Back to top</a></footer>
+</div>
+<script src="js/fx.js" defer></script>
+</body>
+</html>
