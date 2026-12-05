@@ -117,7 +117,7 @@ if (FX.swipe && !reduce) {
   if (document.documentElement.classList.contains('swipein')) {
     const band = document.createElement('div'); band.className = 'band-swipe'; band.setAttribute('aria-hidden', 'true');
     document.documentElement.appendChild(band);
-    setTimeout(() => { band.remove(); document.documentElement.classList.remove('swipein'); }, 900);
+    setTimeout(() => band.remove(), 900);
   }
   try { sessionStorage.removeItem('swipe'); } catch (e) {}
   document.addEventListener('click', e => {
